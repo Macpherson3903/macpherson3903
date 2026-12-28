@@ -12,6 +12,6 @@ I started in 2015 with basic computer training, little access to computers and a
 I keep improving, currently exploring AI and DevOps.
 
 ### Tools
-Next.js · React · TypeScript · Node.js · MongoDB · PostgreSQL · Tailwind CSS · Vercel
+Next.js · React · TypeScript · Node.js · MongoDB · PostgreSQL · Tailwind CSS · Vercel · Python
 
 📫 hello@happidev.pro
