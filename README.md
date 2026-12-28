@@ -1,17 +1,26 @@
-## Hi, I'm Macpherson 👋
+## Hey there 👋
 
-Founder and senior full-stack engineer at [Happidev](https://happidev.pro), a web and product studio in Port Harcourt, Nigeria.
+I'm Macpherson, founder and senior full-stack engineer at [Happidev](https://happidev.pro), based in Port Harcourt, Nigeria.
 
-I started in 2015 with basic computer training, little access to computers and almost no guidance. I taught myself, moved from web design to web development, and now ship real products.
+I mostly build web products with Next.js, React, TypeScript and Node.js.
 
-### What I'm building
-- **Happidev**: premium websites for businesses, and a tech team for startups from idea to product
-- **Happi Growth Programme**: training young Nigerian engineers on real projects
+I also use Figma for design and Python when I'm exploring AI.
 
-### Always learning
-I keep improving, currently exploring AI and DevOps.
+This is where I share the projects, experiments and things I'm currently working on. I'm always learning and improving.
 
-### Tools
-Next.js · React · TypeScript · Node.js · MongoDB · PostgreSQL · Tailwind CSS · Vercel · Python
+---
+
+### Tools & Tech
+- Next.js, React, TypeScript, Tailwind CSS
+- Node.js, MongoDB, PostgreSQL
+- Figma, Vercel, Python
+
+---
+
+### A Bit About Me
+- 🎸 Learning to play the guitar
+- 🤖 Building a local AI assistant to learn Python
+- 🌱 Exploring DevOps
+- 🧱 I like building things that are worthy, fast and built to last
 
 📫 hello@happidev.pro
